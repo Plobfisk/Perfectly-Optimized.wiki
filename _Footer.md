@@ -1,1 +1,1 @@
-asdasd
+https://modrinth.com/modpack/pom/
